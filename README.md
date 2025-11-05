@@ -1,4 +1,4 @@
-# 📄 RAG-Based Research Assistant
+# 📄 RAG Powered AI Knowledge Assistant
 
 A **Retrieval Augmented Generation (RAG)** based research assistant that allows users to upload PDF documents and ask questions about the content.  
 The system extracts text, creates embeddings, retrieves relevant text using **FAISS**, and generates grounded answers using **Llama models via OpenRouter**.
@@ -48,8 +48,8 @@ Architecture | RAG (Retrieval-Augmented Generation)
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/Moin9054/RAG-Based-Research-Assistant.git
-cd RAG-Based-Research-Assistant
+git clone https://github.com/Moin9054/RAG Powered AI Knowledge Assistant.git
+cd RAG Powered AI Knowledge Assistant
 ```
 
 ### 2️⃣ Install dependencies
